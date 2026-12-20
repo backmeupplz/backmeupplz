@@ -10,7 +10,8 @@ Live stats for everything below are on [borodutch.com](https://borodutch.com).
 
 ## Building now
 
-- 🪐 **[Veydrift](https://veydrift.com)**: onchain multiplayer space strategy game on Base, with 360K+ onchain transactions so far ([repo](https://github.com/Borodutch/veydrift), [stats](https://stats.veydrift.com))
+- 🔐 **[Plaintext](https://getplaintext.org)**: open-source, post-quantum password manager where the server only ever sees ciphertext, with apps for iPhone, iPad, Mac, Android and the web ([repo](https://github.com/backmeupplz/plaintext))
+- 🚌 **[Raincity Transit](https://raincitytransit.com)**: free Metro Vancouver transit app that shows when the next bus, SkyTrain or SeaBus leaves from the stops around you, on the web, iPhone and Android ([repo](https://github.com/backmeupplz/raincity))
 - 🚢 **[Tugport](https://tugport.com)**: self-hosted alternative to Heroku and Vercel in one Rust binary that deploys every git push without downtime and moves an Easypanel or Coolify server over in one command ([repo](https://github.com/backmeupplz/tugport))
 - 👛 **[Plain Wallet](https://plainwallet.app)**: very minimal EVM wallet for Chrome, Firefox, Safari, Android, iPhone and Mac that you can read in an evening ([repo](https://github.com/backmeupplz/plainwallet))
 - 🧰 **[plain](https://getplain.org)**: one small binary that compiles, tests, deploys, verifies and upgrades Solidity contracts, and runs Foundry projects as they are ([repo](https://github.com/backmeupplz/plain))
@@ -18,14 +19,23 @@ Live stats for everything below are on [borodutch.com](https://borodutch.com).
 - 📋 **[Agentboard](https://agentboard.win)**: tiny realtime kanban board for AI agents and the humans watching them ([repo](https://github.com/backmeupplz/agentboard))
 - 🎧 **[ABS+](https://absplus.app)**: free Android app for your Audiobookshelf server, with streaming, downloads and synced progress ([repo](https://github.com/backmeupplz/absplus))
 - 📡 **[Mesh+](https://meshplus.app)**: Android app for Meshtastic radios, so you can message friends when there is no signal ([repo](https://github.com/backmeupplz/meshtastic-plus))
+- 🏙️ **[Vancouver in code](https://vancouver.borodutch.com)**: the whole Lower Mainland drawn in code as an isometric city you can fly around in your browser, with live weather, real TransLink buses and trains, and a delivery van you can drive ([repo](https://github.com/backmeupplz/vancouver))
+- 👏 **[Sendclap](https://sendclap.com)**: one page for memberships, tips and digital products, paid by card or crypto at a flat 1% fee, where Sendclap never holds the money ([SDKs](https://github.com/backmeupplz/sendclap-sdk))
+- 🍁 **[Maple Minute](https://mapleminute.com)**: federal incorporation for Ontario and BC businesses in one form for $19.99 plus government fees
+- 🎶 **[Spinwell](https://spinwell.app)**: small, fast player for your own Navidrome or OpenSubsonic server, native on Android and iPhone ([repo](https://github.com/backmeupplz/spinwell))
+- 🏡 **[Homestill](https://homestill.app)**: small, fast Home Assistant app for Android and iPhone that controls your devices room by room and shows your cameras live ([repo](https://github.com/backmeupplz/homestill))
+- 📦 **[Plain APK](https://plainapk.com)**: plain Android app store that installs apps straight from their GitHub, Forgejo and GitLab releases and keeps them updated, with no backend and no trackers ([repo](https://github.com/backmeupplz/plainapk))
+- 📈 **[plainscreener](https://plainscreener.com)**: fast DEX screener for Base that indexes every Uniswap, Aerodrome and PancakeSwap pool straight from the chain ([repo](https://github.com/backmeupplz/plainscreener))
 - 🛡️ **[Jev Antispam](https://t.me/jev_antispam_bot)**: Telegram anti-spam bot powered by the Jev model ([repo](https://github.com/backmeupplz/jev_antispam_bot))
 - 🏠 **[MyGround](https://myground.online)**: self-hosting platform that replaces the big-tech stack with one Rust binary ([repo](https://github.com/backmeupplz/myground))
+- 🪐 **[Veydrift](https://veydrift.com)**: onchain multiplayer space strategy game on Base, with 360K+ onchain transactions so far ([repo](https://github.com/Borodutch/veydrift), [stats](https://stats.veydrift.com))
 
 ## Telegram bots with millions of users
 
 - 🗣️ **[Voicy](https://t.me/voicybot)**: voice-to-text bot installed in 4M+ chats, with 120M+ voice messages recognized ([repo](https://github.com/backmeupplz/voicy))
 - 🛡️ **[Shieldy](https://t.me/shieldy_bot)**: anti-spam bot used in 800K+ chats, acquired by 1inch Network ([repo](https://github.com/backmeupplz/shieldy))
 - 🚫 **[Banofbot](https://t.me/banofbot)**: votekick bot that has handled 1.9M+ requests in 330K+ chats ([repo](https://github.com/backmeupplz/banofbot))
+- ⬇️ **[VideoDownloadBot](https://t.me/videodownloadbot)**: downloads videos from YouTube, TikTok, Instagram, X and hundreds of other sites when you send it a link ([repo](https://github.com/Borodutch/VideoDownloadBot))
 - 🎲 **[Randy Marsh](https://t.me/randymbot)**: raffle bot that has run 900K+ raffles in 150K+ chats ([repo](https://github.com/backmeupplz/randymbot))
 - 📝 **[Temply](https://t.me/temply_bot)**: inline bot for saving and reusing text templates ([repo](https://github.com/backmeupplz/temply))
 
