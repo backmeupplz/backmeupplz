@@ -30,6 +30,7 @@ Live stats for everything below are on [borodutch.com](https://borodutch.com).
 - 🏮 **[Lanternlog](https://lanternlog.com)**: one small server that hosts many blogs on their own domains and makes every post easy for search engines and AI assistants to find and cite ([repo](https://github.com/backmeupplz/lanternlog))
 - ⌚ **[Project Horae](https://projecthorae.com)**: thinner, band-shaped, open-source e-paper watch built in public as a miniaturized successor to Watchy ([repo](https://github.com/backmeupplz/project-horae))
 - 📚 **[We Don't Live a Thousand Years](https://life.borodutch.com)**: 305 short, actionable ideas from my book with Juliya Carlucci, with the 517 sources behind them one tap away ([repo](https://github.com/backmeupplz/life-borodutch))
+- 🥱 **[Yawn](https://useyawn.com)**: guided NSDR, meditation and self-hypnosis for the web, iPhone and Android, where you pull the sheet up to rest longer ([repo](https://github.com/backmeupplz/yawn))
 - 🛡️ **[Jev Antispam](https://t.me/jev_antispam_bot)**: Telegram anti-spam bot powered by the Jev model ([repo](https://github.com/backmeupplz/jev_antispam_bot))
 - 🏠 **[MyGround](https://myground.online)**: self-hosting platform that replaces the big-tech stack with one Rust binary ([repo](https://github.com/backmeupplz/myground))
 - 🪐 **[Veydrift](https://veydrift.com)**: onchain multiplayer space strategy game on Base, with 360K+ onchain transactions so far ([repo](https://github.com/Borodutch/veydrift), [stats](https://stats.veydrift.com))
